@@ -4,3 +4,4 @@ Welcome to the out-of-office-app wiki!
 2. [Agent] User profile location to mark as OOO
 3. [Admin] Bulk edit OOO status for agents
 4. [Admin] List of agents & their OOO status
+5. [Agent] Prevent tickets from being assigned to agent that is OOO
