@@ -3,4 +3,4 @@ Welcome to the out-of-office-app wiki!
 1. [Agent] Away button that re-assigns tickets to parent group of current assignee with tag & trigger combinations
 2. [Agent] User profile location to mark as OOO
 3. [Admin] Bulk edit OOO status for agents
-4. 
+4. [Admin] List of agents & their OOO status
