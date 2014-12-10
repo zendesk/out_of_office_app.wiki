@@ -1,1 +1,1 @@
-See README.md
+[See README.md](https://github.com/ZendeskES/out-of-office-app/blob/master/README.md)
